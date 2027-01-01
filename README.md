@@ -2,6 +2,11 @@
 
 Depot Git pour le projet Assistant de Revue de Code.
 
+## Livrables
+
+- [Présentation PowerPoint](./presentation-assistant-revue-code.pptx)
+- [Rapport PDF](./rapport-revue-ia.pdf)
+
 ## Revue IA des pull requests
 
 Le workflow `.github/workflows/ai-review.yml` analyse les diffs des pull requests
