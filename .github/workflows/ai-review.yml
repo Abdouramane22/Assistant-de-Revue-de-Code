@@ -1,12 +1,13 @@
 name: AI code review
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
+  issues: write
   pull-requests: read
 
 concurrency:
@@ -15,6 +16,7 @@ concurrency:
 
 jobs:
   review:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: self-hosted
     steps:
       - name: Check out trusted base revision
